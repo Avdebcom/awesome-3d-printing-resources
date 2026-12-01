@@ -26,8 +26,10 @@ Entries marked *by the list maintainer* are free tools made by [AVDEB](https://a
 
 - [Bambu Studio](https://github.com/bambulab/BambuStudio) - Open-source slicer for Bambu Lab printers, based on PrusaSlicer.
 - [Cura](https://github.com/Ultimaker/Cura) - UltiMaker's open-source slicer with a large plugin marketplace.
+- [grid-apps](https://github.com/GridSpace/grid-apps) - Browser-based slicer for 3D printing and mesh editing.
 - [Kiri:Moto](https://grid.space/kiri/) - Browser-based slicer for FDM, SLA, CNC and laser.
 - [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) - Community slicer with built-in calibration tests and profiles for many printers.
+- [PancakeSlicer](https://github.com/ZimengXiong/PancakeSlicer) - Self-hosted 3D printing slicer with a web UI.
 - [PrusaSlicer](https://github.com/prusa3d/PrusaSlicer) - Feature-rich open-source slicer from Prusa Research with broad printer support.
 - [Slic3r](https://github.com/slic3r/Slic3r) - The original open-source G-code generator many modern slicers are based on.
 - [Slicer](https://github.com/Slicer/Slicer) - Open source software for visualization and image computing.
@@ -35,6 +37,7 @@ Entries marked *by the list maintainer* are free tools made by [AVDEB](https://a
 
 ## Firmware
 
+- [ESP3D](https://github.com/luc-github/ESP3D) - Firmware for ESP8266/ESP8285/ESP32 used with 3D printers.
 - [kiauh](https://github.com/dw-0/kiauh) - Helper for installing and updating Klipper firmware.
 - [Klipper](https://github.com/Klipper3d/klipper) - Firmware that offloads motion planning to a host computer for faster, smoother printing.
 - [Marlin](https://github.com/MarlinFirmware/Marlin) - The most widely used firmware for RepRap-style 3D printers.
@@ -45,10 +48,13 @@ Entries marked *by the list maintainer* are free tools made by [AVDEB](https://a
 
 - [bambuddy](https://github.com/maziggy/bambuddy) - Self-hosted command center for managing Bambu Lab printers.
 - [Fluidd](https://github.com/fluidd-core/fluidd) - Responsive web interface for Klipper.
+- [ha-bambulab](https://github.com/greghesp/ha-bambulab) - Home Assistant integration for Bambu Lab printers.
 - [KlipperScreen](https://github.com/KlipperScreen/KlipperScreen) - Touchscreen interface for Klipper.
 - [Mainsail](https://github.com/mainsail-crew/mainsail) - Lightweight web interface for Klipper.
 - [Moonraker](https://github.com/Arksine/moonraker) - API web server that connects Klipper to front ends and integrations.
 - [Obico](https://github.com/TheSpaghettiDetective/obico-server) - Self-hostable AI print failure detection and remote access for OctoPrint and Klipper.
+- [octo4a](https://github.com/feelfreelinux/octo4a) - Use your old Android device as an OctoPrint server.
+- [OctoDash](https://github.com/UnchartedBull/OctoDash) - Dashboard for OctoPrint.
 - [OctoPrint](https://github.com/OctoPrint/OctoPrint) - Web interface to control and monitor a printer, with hundreds of plugins.
 - [Spoolman](https://github.com/Donkie/Spoolman) - Self-hosted filament spool inventory that integrates with Klipper and OctoPrint.
 
@@ -62,6 +68,7 @@ Entries marked *by the list maintainer* are free tools made by [AVDEB](https://a
 - [dune3d](https://github.com/dune3d/dune3d) - 3D CAD application for designing models.
 - [dust3d](https://github.com/huxingyi/dust3d) - Cross-platform software for creating low poly 3D models.
 - [FreeCAD](https://www.freecad.org) - Open-source parametric 3D CAD modeler.
+- [ImplicitCAD](https://github.com/Haskell-Things/ImplicitCAD) - Math-inspired CAD program for 2D and 3D geometry.
 - [OpenSCAD](https://openscad.org) - Script-based solid CAD modeler for parametric parts.
 - [SolveSpace](https://solvespace.com) - Lightweight parametric 2D and 3D CAD.
 - [Tinkercad](https://www.tinkercad.com) - Free browser-based beginner CAD from Autodesk.
@@ -74,6 +81,7 @@ Entries marked *by the list maintainer* are free tools made by [AVDEB](https://a
 - [sdf](https://github.com/fogleman/sdf) - Simple SDF mesh generation tool in Python.
 - [STL Repair Tool](https://avdeb.com/tools/stl-repair/) - Fills holes and fixes non-manifold edges and flipped normals to return a watertight STL. Free, *by the list maintainer*.
 - [STL Viewer](https://avdeb.com/tools/stl-viewer/) - Preview STL, 3MF or OBJ files in the browser with measurements; files are not uploaded. Free, *by the list maintainer*.
+- [UVtools](https://github.com/sn4k3/UVtools) - File analysis, calibration, repair, conversion, and manipulation for MSLA/DLP.
 
 ## Online Generators
 

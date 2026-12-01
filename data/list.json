@@ -57,6 +57,14 @@
       "source": "seed"
     },
     {
+      "name": "grid-apps",
+      "url": "https://github.com/GridSpace/grid-apps",
+      "description": "Browser-based slicer for 3D printing and mesh editing.",
+      "section": "Slicers",
+      "source": "github",
+      "added": "2026-12-01"
+    },
+    {
       "name": "Kiri:Moto",
       "url": "https://grid.space/kiri/",
       "description": "Browser-based slicer for FDM, SLA, CNC and laser",
@@ -69,6 +77,14 @@
       "description": "Community slicer with built-in calibration tests and profiles for many printers",
       "section": "Slicers",
       "source": "seed"
+    },
+    {
+      "name": "PancakeSlicer",
+      "url": "https://github.com/ZimengXiong/PancakeSlicer",
+      "description": "Self-hosted 3D printing slicer with a web UI.",
+      "section": "Slicers",
+      "source": "github",
+      "added": "2026-12-01"
     },
     {
       "name": "PrusaSlicer",
@@ -98,6 +114,14 @@
       "description": "PrusaSlicer fork with extra settings and calibration tools",
       "section": "Slicers",
       "source": "seed"
+    },
+    {
+      "name": "ESP3D",
+      "url": "https://github.com/luc-github/ESP3D",
+      "description": "Firmware for ESP8266/ESP8285/ESP32 used with 3D printers.",
+      "section": "Firmware",
+      "source": "github",
+      "added": "2026-12-01"
     },
     {
       "name": "kiauh",
@@ -151,6 +175,14 @@
       "source": "seed"
     },
     {
+      "name": "ha-bambulab",
+      "url": "https://github.com/greghesp/ha-bambulab",
+      "description": "Home Assistant integration for Bambu Lab printers.",
+      "section": "Printer Control and Monitoring",
+      "source": "github",
+      "added": "2026-12-01"
+    },
+    {
       "name": "KlipperScreen",
       "url": "https://github.com/KlipperScreen/KlipperScreen",
       "description": "Touchscreen interface for Klipper",
@@ -177,6 +209,22 @@
       "description": "Self-hostable AI print failure detection and remote access for OctoPrint and Klipper",
       "section": "Printer Control and Monitoring",
       "source": "seed"
+    },
+    {
+      "name": "octo4a",
+      "url": "https://github.com/feelfreelinux/octo4a",
+      "description": "Use your old Android device as an OctoPrint server.",
+      "section": "Printer Control and Monitoring",
+      "source": "github",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "OctoDash",
+      "url": "https://github.com/UnchartedBull/OctoDash",
+      "description": "Dashboard for OctoPrint.",
+      "section": "Printer Control and Monitoring",
+      "source": "github",
+      "added": "2026-12-01"
     },
     {
       "name": "OctoPrint",
@@ -252,6 +300,14 @@
       "source": "seed"
     },
     {
+      "name": "ImplicitCAD",
+      "url": "https://github.com/Haskell-Things/ImplicitCAD",
+      "description": "Math-inspired CAD program for 2D and 3D geometry.",
+      "section": "CAD and Modeling",
+      "source": "github",
+      "added": "2026-12-01"
+    },
+    {
       "name": "OpenSCAD",
       "url": "https://openscad.org",
       "description": "Script-based solid CAD modeler for parametric parts",
@@ -316,6 +372,14 @@
       "section": "Mesh Viewing and Repair",
       "own": true,
       "source": "seed"
+    },
+    {
+      "name": "UVtools",
+      "url": "https://github.com/sn4k3/UVtools",
+      "description": "File analysis, calibration, repair, conversion, and manipulation for MSLA/DLP.",
+      "section": "Mesh Viewing and Repair",
+      "source": "github",
+      "added": "2026-12-01"
     },
     {
       "name": "3D Text Generator",
