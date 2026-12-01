@@ -29,6 +29,7 @@ Entries marked *by the list maintainer* are free tools made by [AVDEB](https://a
 - [Cura](https://github.com/Ultimaker/Cura) - UltiMaker's open-source slicer with a large plugin marketplace.
 - [grid-apps](https://github.com/GridSpace/grid-apps) - Browser-based slicer for 3D printing and mesh editing.
 - [Kiri:Moto](https://grid.space/kiri/) - Browser-based slicer for FDM, SLA, CNC and laser.
+- [Lumina-Layers](https://github.com/lumina-layer-studio/Lumina-Layers) - Full-color flat FDM printing with calibrated filament layer mixing.
 - [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) - Community slicer with built-in calibration tests and profiles for many printers.
 - [PancakeSlicer](https://github.com/ZimengXiong/PancakeSlicer) - Self-hosted 3D printing slicer with a web UI.
 - [PrusaSlicer](https://github.com/prusa3d/PrusaSlicer) - Feature-rich open-source slicer from Prusa Research with broad printer support.
@@ -42,6 +43,7 @@ Entries marked *by the list maintainer* are free tools made by [AVDEB](https://a
 - [kiauh](https://github.com/dw-0/kiauh) - Helper for installing and updating Klipper firmware.
 - [Klipper](https://github.com/Klipper3d/klipper) - Firmware that offloads motion planning to a host computer for faster, smoother printing.
 - [Marlin](https://github.com/MarlinFirmware/Marlin) - The most widely used firmware for RepRap-style 3D printers.
+- [OctoPrint-FirmwareUpdater](https://github.com/OctoPrint/OctoPrint-FirmwareUpdater) - OctoPrint plugin for flashing pre-compiled firmware images to a 3D printer.
 - [Prusa Firmware](https://github.com/prusa3d/Prusa-Firmware) - Firmware for Prusa i3 MK3-series printers.
 - [RepRapFirmware](https://github.com/Duet3D/RepRapFirmware) - Firmware for Duet electronics with a web interface and G-code macros.
 
@@ -52,6 +54,8 @@ Entries marked *by the list maintainer* are free tools made by [AVDEB](https://a
 - [ha-bambulab](https://github.com/greghesp/ha-bambulab) - Home Assistant integration for Bambu Lab printers.
 - [KlipperScreen](https://github.com/KlipperScreen/KlipperScreen) - Touchscreen interface for Klipper.
 - [Mainsail](https://github.com/mainsail-crew/mainsail) - Lightweight web interface for Klipper.
+- [MainsailOS](https://github.com/mainsail-crew/MainsailOS) - Raspberry Pi distribution for managing Klipper 3D printers.
+- [mcp-3D-printer-server](https://github.com/DMontgomery40/mcp-3D-printer-server) - Connects MCP to major 3D printer APIs for control and monitoring.
 - [Moonraker](https://github.com/Arksine/moonraker) - API web server that connects Klipper to front ends and integrations.
 - [Obico](https://github.com/TheSpaghettiDetective/obico-server) - Self-hostable AI print failure detection and remote access for OctoPrint and Klipper.
 - [octo4a](https://github.com/feelfreelinux/octo4a) - Use your old Android device as an OctoPrint server.
@@ -70,6 +74,7 @@ Entries marked *by the list maintainer* are free tools made by [AVDEB](https://a
 - [dust3d](https://github.com/huxingyi/dust3d) - Cross-platform software for creating low poly 3D models.
 - [FreeCAD](https://www.freecad.org) - Open-source parametric 3D CAD modeler.
 - [ImplicitCAD](https://github.com/Haskell-Things/ImplicitCAD) - Math-inspired CAD program for 2D and 3D geometry.
+- [NopSCADlib](https://github.com/nophead/NopSCADlib) - Library of parts modelled in OpenSCAD for various projects.
 - [OpenSCAD](https://openscad.org) - Script-based solid CAD modeler for parametric parts.
 - [SolveSpace](https://solvespace.com) - Lightweight parametric 2D and 3D CAD.
 - [Tinkercad](https://www.tinkercad.com) - Free browser-based beginner CAD from Autodesk.
@@ -127,6 +132,7 @@ Entries marked *by the list maintainer* are free tools made by [AVDEB](https://a
 ## Calibration and Guides
 
 - [Ellis' Print Tuning Guide](https://ellis3dp.com/Print-Tuning-Guide/) - Detailed guide to tuning and calibrating FDM printers.
+- [klippain-shaketune](https://github.com/Frix-x/klippain-shaketune) - Klipper streamlined input shaper workflow and calibration tools.
 - [RepRap Wiki](https://reprap.org/wiki/RepRap) - Home of open-source 3D printing, with documentation on hardware and firmware.
 - [Simplify3D Print Quality Guide](https://www.simplify3d.com/resources/print-quality-troubleshooting/) - Picture-based troubleshooting of common print problems.
 - [Teaching Tech Calibration](https://teachingtechyt.github.io/calibration.html) - Interactive generator for calibration G-code.
