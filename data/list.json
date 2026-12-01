@@ -76,6 +76,14 @@
       "source": "seed"
     },
     {
+      "name": "Lumina-Layers",
+      "url": "https://github.com/lumina-layer-studio/Lumina-Layers",
+      "description": "Full-color flat FDM printing with calibrated filament layer mixing.",
+      "section": "Slicers",
+      "source": "github",
+      "added": "2026-12-01"
+    },
+    {
       "name": "OrcaSlicer",
       "url": "https://github.com/OrcaSlicer/OrcaSlicer",
       "description": "Community slicer with built-in calibration tests and profiles for many printers",
@@ -150,6 +158,14 @@
       "source": "seed"
     },
     {
+      "name": "OctoPrint-FirmwareUpdater",
+      "url": "https://github.com/OctoPrint/OctoPrint-FirmwareUpdater",
+      "description": "OctoPrint plugin for flashing pre-compiled firmware images to a 3D printer.",
+      "section": "Firmware",
+      "source": "github",
+      "added": "2026-12-01"
+    },
+    {
       "name": "Prusa Firmware",
       "url": "https://github.com/prusa3d/Prusa-Firmware",
       "description": "Firmware for Prusa i3 MK3-series printers",
@@ -199,6 +215,22 @@
       "description": "Lightweight web interface for Klipper",
       "section": "Printer Control and Monitoring",
       "source": "seed"
+    },
+    {
+      "name": "MainsailOS",
+      "url": "https://github.com/mainsail-crew/MainsailOS",
+      "description": "Raspberry Pi distribution for managing Klipper 3D printers.",
+      "section": "Printer Control and Monitoring",
+      "source": "github",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "mcp-3D-printer-server",
+      "url": "https://github.com/DMontgomery40/mcp-3D-printer-server",
+      "description": "Connects MCP to major 3D printer APIs for control and monitoring.",
+      "section": "Printer Control and Monitoring",
+      "source": "github",
+      "added": "2026-12-01"
     },
     {
       "name": "Moonraker",
@@ -307,6 +339,14 @@
       "name": "ImplicitCAD",
       "url": "https://github.com/Haskell-Things/ImplicitCAD",
       "description": "Math-inspired CAD program for 2D and 3D geometry.",
+      "section": "CAD and Modeling",
+      "source": "github",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "NopSCADlib",
+      "url": "https://github.com/nophead/NopSCADlib",
+      "description": "Library of parts modelled in OpenSCAD for various projects.",
       "section": "CAD and Modeling",
       "source": "github",
       "added": "2026-12-01"
@@ -574,6 +614,14 @@
       "description": "Detailed guide to tuning and calibrating FDM printers",
       "section": "Calibration and Guides",
       "source": "seed"
+    },
+    {
+      "name": "klippain-shaketune",
+      "url": "https://github.com/Frix-x/klippain-shaketune",
+      "description": "Klipper streamlined input shaper workflow and calibration tools.",
+      "section": "Calibration and Guides",
+      "source": "github",
+      "added": "2026-12-01"
     },
     {
       "name": "RepRap Wiki",
