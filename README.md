@@ -15,6 +15,7 @@ Entries marked *by the list maintainer* are free tools made by [AVDEB](https://a
 - [Mesh Viewing and Repair](#mesh-viewing-and-repair)
 - [Online Generators](#online-generators)
 - [Model Repositories](#model-repositories)
+- [Print Services and Pricing](#print-services-and-pricing)
 - [Open-Source Hardware](#open-source-hardware)
 - [Calibration and Guides](#calibration-and-guides)
 - [Communities](#communities)
@@ -75,6 +76,7 @@ Entries marked *by the list maintainer* are free tools made by [AVDEB](https://a
 
 ## Mesh Viewing and Repair
 
+- [3DPrintMates Converters](https://3dprintmates.com/tools/) - In-browser 3MF, OBJ and GLB to STL and STL to 3MF converters; files stay on your device.
 - [ADMesh](https://github.com/admesh/admesh) - Command-line tool and library for processing and repairing STL files.
 - [F3D](https://github.com/f3d-app/f3d) - Fast, minimalist 3D viewer for STL, 3MF, OBJ and more.
 - [MeshLab](https://www.meshlab.net) - Open-source system for processing and editing triangle meshes.
@@ -94,6 +96,7 @@ Entries marked *by the list maintainer* are free tools made by [AVDEB](https://a
 
 ## Model Repositories
 
+- [3DPrintMates Models](https://3dprintmates.com/models/) - Community library of free and paid STL and 3MF files with per-model licenses and print cards.
 - [Cults](https://cults3d.com) - Marketplace for free and paid printable models.
 - [MakerWorld](https://makerworld.com) - Bambu Lab's model library with ready-to-print profiles.
 - [manyfold](https://github.com/manyfold3d/manyfold) - Self-hosted digital asset manager for 3D print files.
@@ -102,6 +105,19 @@ Entries marked *by the list maintainer* are free tools made by [AVDEB](https://a
 - [Smithsonian 3D](https://3d.si.edu) - Scanned museum objects you can download and print.
 - [Thangs](https://thangs.com) - Model search engine with geometric search across repositories.
 - [Thingiverse](https://www.thingiverse.com) - One of the oldest and largest free model libraries.
+
+## Print Services and Pricing
+
+*Get parts printed, or price your own prints.*
+
+- [3D Print Cost Calculator](https://3dprintmates.com/tools/3d-print-cost-calculator/) - Price a print from filament, electricity, machine time, labor and markup.
+- [3DPrintMates Print Services](https://3dprintmates.com/3d-printing-services/) - Directory of local US print shops, print farms and makerspaces by city.
+- [Craftcloud](https://craftcloud3d.com) - Compares prices across many online print services and materials.
+- [JLC3DP](https://jlc3dp.com) - Low-cost online SLA, MJF, SLS and metal printing.
+- [PCBWay 3D Printing](https://www.pcbway.com/rapid-prototyping/3D-Printing/) - Online FDM, SLA, SLS, MJF and metal printing from the PCB maker.
+- [Sculpteo](https://www.sculpteo.com) - Online industrial 3D printing service with a wide range of materials.
+- [Treatstock](https://www.treatstock.com) - Marketplace of independent print services with instant quotes.
+- [Xometry](https://www.xometry.com) - On-demand manufacturing network including industrial 3D printing.
 
 ## Open-Source Hardware
 

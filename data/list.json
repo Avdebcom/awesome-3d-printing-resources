@@ -29,6 +29,10 @@
       "name": "Model Repositories"
     },
     {
+      "name": "Print Services and Pricing",
+      "description": "Get parts printed, or price your own prints"
+    },
+    {
       "name": "Open-Source Hardware"
     },
     {
@@ -329,6 +333,14 @@
       "source": "seed"
     },
     {
+      "name": "3DPrintMates Converters",
+      "url": "https://3dprintmates.com/tools/",
+      "description": "In-browser 3MF, OBJ and GLB to STL and STL to 3MF converters; files stay on your device",
+      "section": "Mesh Viewing and Repair",
+      "source": "seed",
+      "added": "2026-11-30"
+    },
+    {
       "name": "ADMesh",
       "url": "https://github.com/admesh/admesh",
       "description": "Command-line tool and library for processing and repairing STL files",
@@ -414,6 +426,14 @@
       "source": "seed"
     },
     {
+      "name": "3DPrintMates Models",
+      "url": "https://3dprintmates.com/models/",
+      "description": "Community library of free and paid STL and 3MF files with per-model licenses and print cards",
+      "section": "Model Repositories",
+      "source": "seed",
+      "added": "2026-11-30"
+    },
+    {
       "name": "Cults",
       "url": "https://cults3d.com",
       "description": "Marketplace for free and paid printable models",
@@ -469,6 +489,70 @@
       "description": "One of the oldest and largest free model libraries",
       "section": "Model Repositories",
       "source": "seed"
+    },
+    {
+      "name": "3D Print Cost Calculator",
+      "url": "https://3dprintmates.com/tools/3d-print-cost-calculator/",
+      "description": "Price a print from filament, electricity, machine time, labor and markup",
+      "section": "Print Services and Pricing",
+      "source": "seed",
+      "added": "2026-11-30"
+    },
+    {
+      "name": "3DPrintMates Print Services",
+      "url": "https://3dprintmates.com/3d-printing-services/",
+      "description": "Directory of local US print shops, print farms and makerspaces by city",
+      "section": "Print Services and Pricing",
+      "source": "seed",
+      "added": "2026-11-30"
+    },
+    {
+      "name": "Craftcloud",
+      "url": "https://craftcloud3d.com",
+      "description": "Compares prices across many online print services and materials",
+      "section": "Print Services and Pricing",
+      "source": "seed",
+      "added": "2026-11-30"
+    },
+    {
+      "name": "JLC3DP",
+      "url": "https://jlc3dp.com",
+      "description": "Low-cost online SLA, MJF, SLS and metal printing",
+      "section": "Print Services and Pricing",
+      "source": "seed",
+      "added": "2026-11-30"
+    },
+    {
+      "name": "PCBWay 3D Printing",
+      "url": "https://www.pcbway.com/rapid-prototyping/3D-Printing/",
+      "description": "Online FDM, SLA, SLS, MJF and metal printing from the PCB maker",
+      "section": "Print Services and Pricing",
+      "source": "seed",
+      "added": "2026-11-30"
+    },
+    {
+      "name": "Sculpteo",
+      "url": "https://www.sculpteo.com",
+      "description": "Online industrial 3D printing service with a wide range of materials",
+      "section": "Print Services and Pricing",
+      "source": "seed",
+      "added": "2026-11-30"
+    },
+    {
+      "name": "Treatstock",
+      "url": "https://www.treatstock.com",
+      "description": "Marketplace of independent print services with instant quotes",
+      "section": "Print Services and Pricing",
+      "source": "seed",
+      "added": "2026-11-30"
+    },
+    {
+      "name": "Xometry",
+      "url": "https://www.xometry.com",
+      "description": "On-demand manufacturing network including industrial 3D printing",
+      "section": "Print Services and Pricing",
+      "source": "seed",
+      "added": "2026-11-30"
     },
     {
       "name": "Enraged Rabbit Carrot Feeder",
