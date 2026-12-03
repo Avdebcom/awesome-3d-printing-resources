@@ -590,6 +590,12 @@
       "source": "seed"
     },
     {
+      "name": "SolidCraft for 3D Printing",
+      "url": "https://solidcraftguide.com/solidcraft-for-3d-printing",
+      "description": "Guide to choosing STL, 3MF or STEP for a SolidCraft part and editing an imported mesh.",
+      "section": "Calibration and Guides"
+    },
+    {
       "name": "Teaching Tech Calibration",
       "url": "https://teachingtechyt.github.io/calibration.html",
       "description": "Interactive generator for calibration G-code",
