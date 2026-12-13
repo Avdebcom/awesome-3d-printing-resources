@@ -515,6 +515,12 @@
       "added": "2026-11-30"
     },
     {
+      "name": "FilamentQuote",
+      "url": "https://filamentquote.com/batch-3d-printing-calculator",
+      "description": "Price multi-plate FDM orders using separate time and filament estimates for a partial final plate.",
+      "section": "Print Services and Pricing"
+    },
+    {
       "name": "JLC3DP",
       "url": "https://jlc3dp.com",
       "description": "Low-cost online SLA, MJF, SLS and metal printing",
