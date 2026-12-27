@@ -530,6 +530,7 @@
       "source": "seed",
       "added": "2026-11-30"
     },
+    {"name": "Print3DPricing Filament Price Index", "url": "https://print3dpricing.com/filament-price-index/", "description": "Compares filament prices per kilogram across spool sizes and estimates material cost for a given part weight.", "section": "Print Services and Pricing"},
     {
       "name": "Sculpteo",
       "url": "https://www.sculpteo.com",
